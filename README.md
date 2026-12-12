@@ -23,7 +23,7 @@ Kırklareli Üniversitesi Mühendislik Fakültesi Yazılım Mühendisliği Böl�
 - **Veritabanı:** MySQL ve JDBC (`mysql-connector-j`)
 - **Mimari ve Yapı:** Katmanlı mimari (`ui`, `service`, `dao`, `model`, `pattern`)
 - **Soyut Sınıflar (Abstract Class):** `Kullanici` (alt sınıfları: `Hasta`, `Doktor`, `Personel`) ve `Bildirim` (alt sınıfı: `SistemBildirimi`)
-- **Tasarım Desenleri:** Singleton, Factory, Observer, State, Strategy, Facade
+- **Tasarım Desenleri:** Singleton, Factory, Observer, State, Strategy, Facade.
 
 ## Kurulum ve Çalıştırma Adımları
 1. **Depoyu Klonlayın:**
